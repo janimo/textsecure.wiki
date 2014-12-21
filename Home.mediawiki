@@ -1,5 +1,5 @@
 = Library =
-* [Library]
+* [[Library]]
 
 = Client =
 == Usage and installation instructions ==
