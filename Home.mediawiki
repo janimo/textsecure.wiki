@@ -1,7 +1,8 @@
 * [Library usage](wiki/Library)
 
-## Usage and installation instructions
-### Ubuntu 14.10
+= Client =
+== Usage and installation instructions ==
+=== Ubuntu 14.10 ===
 Install dependencies and build the project
   aptitude install golang mercurial
   mkdir ~/go/bin; export GOPATH=~/go; export PATH=$PATH:$GOPATH
