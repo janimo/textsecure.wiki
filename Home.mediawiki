@@ -1,4 +1,5 @@
-* [Library usage](wiki/Library)
+= Library =
+* [Library]
 
 = Client =
 == Usage and installation instructions ==
