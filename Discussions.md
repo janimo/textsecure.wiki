@@ -1,0 +1,1 @@
+We have a mailing list at [https://groups.google.com/forum/#!forum/textsecure-go](https://groups.google.com/forum/#!forum/textsecure-go)
