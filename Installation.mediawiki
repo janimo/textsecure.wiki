@@ -8,7 +8,7 @@ Install dependencies and build the project
   aptitude install golang mercurial
   mkdir ~/go/bin; export GOPATH=~/go; export PATH=$PATH:$GOPATH
   go get github.com/janimo/textsecure/
-  cd ~/go/src/github.com/janimo/textsecure/cmd
+  cd ~/go/src/github.com/janimo/textsecure/cmd/textsecure
   go build
 Adjust the config file in `~/go/src/github.com/janimo/textsecure/cmd/.config/config.yml`, e.g. insert your phone numer:
   tel: "+49174XXX"
