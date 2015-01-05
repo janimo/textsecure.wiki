@@ -3,9 +3,18 @@
 
 = Client =
 == Usage and installation instructions ==
-=== Ubuntu 14.10 ===
-Install dependencies and build the project
+The client has been built successfully on the following platforms: 
+* Ubuntu 14.10
+* Arch Linux
+=== Obtaining Dependencies ===
+==== Debian based Distributions  ====
+Install dependencies:
   aptitude install golang mercurial
+==== Arch Linux ====
+Install dependencies:
+  pacman -S go mercurial
+=== Building the Project ===
+You can technically put your GOPATH whereever you like as long as you like, we use ~/go/bin as an example:
   mkdir ~/go/bin; export GOPATH=~/go; export PATH=$PATH:$GOPATH
   go get github.com/janimo/textsecure/
   cd ~/go/src/github.com/janimo/textsecure/cmd/textsecure
@@ -19,3 +28,5 @@ Input the numer you recieved on your mobile phone via SMS
   2014/12/21 15:59:25 Registration done
 After the successfull response, close the application. To send a message, create a contact in `~/go/src/github.com/janimo/textsecure/cmd/.config/contacts.yml` and use this command:
   ./textsecure -to="Simon" -message="Secret Hello World"
+you can also send attachments, e.g. 
+  ./textsecure -to="Simon" -message="Secret Hello World" -attachment="~/mypicture.png"
