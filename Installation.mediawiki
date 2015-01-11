@@ -1,5 +1,6 @@
 = Library =
 * [[Library]]
+There's some documentation here generated automagically by godoc based on the comments in the source code: https://godoc.org/github.com/janimo/textsecure
 
 = Client =
 == Usage and installation instructions ==
