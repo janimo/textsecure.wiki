@@ -20,7 +20,7 @@ You can technically put your GOPATH whereever you like as long as you like, we u
   go get github.com/janimo/textsecure/
   cd ~/go/src/github.com/janimo/textsecure/cmd/textsecure
   go build
-Adjust the config file in `~/go/src/github.com/janimo/textsecure/cmd/.config/config.yml`, e.g. insert your phone numer:
+Adjust the config file in `~/go/src/github.com/janimo/textsecure/cmd/textsecure/.config/config.yml`, e.g. adjust your phone number (or change `verificationType` to _voice_ for landline numbers):
   tel: "+49174XXX"
 Now start registration on the WhisperSystem server
   ./textsecure
