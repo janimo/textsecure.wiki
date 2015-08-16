@@ -27,7 +27,7 @@ Now start registration on the WhisperSystem server
 Input the numer you recieved on your mobile phone via SMS
   Enter verification number (without the '-')>427-741
   2014/12/21 15:59:25 Registration done
-After the successfull response, close the application. To send a message, create a contact in `~/go/src/github.com/janimo/textsecure/cmd/.config/contacts.yml` and use this command:
+After the successfull response, close the application. To send a message, create a contact in `~/go/src/github.com/janimo/textsecure/cmd/textsecure/.config/contacts.yml` and use this command:
   ./textsecure -to="Simon" -message="Secret Hello World"
 you can also send attachments, e.g. 
   ./textsecure -to="Simon" -message="Secret Hello World" -attachment="~/mypicture.png"
